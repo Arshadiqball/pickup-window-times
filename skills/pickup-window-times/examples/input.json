@@ -1,0 +1,12 @@
+{
+  "rows": [
+    {
+      "at": "15:30",
+      "note": "Earliest pickup"
+    },
+    {
+      "at": "16:00",
+      "note": "Latest pickup"
+    }
+  ]
+}
